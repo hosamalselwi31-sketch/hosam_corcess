@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> HTML </title>
+   <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container navbar">
+          <div class="logo">أكاديمية حسام للبرمجة</div>
+            <ul class="nav-links">
+               <li><a class="a" href="index.html">الرئيسية</a></li>
+               <li><a class="a" href="html-cource.html" class="active">HTML</a></li>
+               <li><a class="a" href="css-course.html">CSS</a></li>
+               <li><a class="a" href="log.html">تسجيل</a></li>
+               <li><a class="a" href="cont.html">اتصل بنا</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="container course-layout">
+        <aside class="sidebar">
+            <h3><i class="fas fa-list"></i> فهرس الدروس</h3>
+            <ul>
+                <li><a href="#">1. مقدمة في الويب</a></li>
+                <li><a href="#">2. هيكلية الصفحة (Structure)</a></li>
+                <li><a href="#">3. العناوين والفقرات</a></li>
+                <li><a href="#">4. الروابط والصور</a></li>
+                <li><a href="#">5. القوائم والجداول</a></li>
+                <li><a href="#">6. النماذج (Forms)</a></li>
+                <li><a href="#">7. الوسائط المتعددة</a></li>
+                <li><a href="#">8. المشروع النهائي</a></li>
+            </ul>
+            <div style="margin-top: 30px; background: #f9f9f9; padding: 15px; border-radius: 5px;">
+                <h4><i class="fas fa-info-circle"></i> معلومات الدورة</h4>
+                <p style="font-size: 0.9rem;">المستوى: مبتدئ<br>المدة: 5 ساعات<br>الشهادة: متاحة</p>
+            </div>
+        </aside>
+
+        <main class="course-content">
+            <h1 style="color: #2c3e50; margin-bottom: 20px;">الدرس الأول: أساسيات HTML</h1>
+            <p>لغة HTML (HyperText Markup Language) هي الهيكل العظمي لأي موقع ويب. في هذا الدرس، سنتعلم كيف يفهم المتصفح الكود الخاص بك ويعرضه للمستخدم.</p>
+            
+            <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?ixlib=rb-1.2.1&auto=format&fit=crop&w=1000&q=80" alt="Code" style="width: 100%; height: 300px; object-fit: cover; margin: 20px 0; border-radius: 8px;">
+
+            <h2>ماذا ستتعلم في هذا الكورس؟</h2>
+            <ul style="list-style: disc; margin-right: 20px; margin-bottom: 30px; line-height: 2;">
+                <li>كيفية إنشاء ملفات HTML وفتحها في المتصفح.</li>
+                <li>الفرق بين وسوم الفتح والإغلاق.</li>
+                <li>كيفية تنظيم الصفحة باستخدام الهيدر والفوتر والقوائم.</li>
+                <li>أفضل الممارسات (Best Practices) لكتابة كود نظيف.</li>
+            </ul>
+
+            <h3>مثال على الكود الأساسي:</h3>
+            <p>كل صفحة ويب يجب أن تبدأ بهذا الهيكل القياسي:</p>
+            <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html lang="ar"&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;عنوان الصفحة&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;header&gt;
+        &lt;h1&gt;مرحباً بك في موقع حسام للبرمجه&lt;/h1&gt;
+    &lt;/header&gt;
+    
+    &lt;p&gt;هذا هو أول موقع أقوم ببرمجته!&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;
+            </pre>
+
+            <h2>المشروع التطبيقي</h2>
+            <p>في نهاية هذه الوحدة، ستقوم ببناء <strong>موقع سيرة ذاتية (CV)</strong> خاص بك يحتوي على:</p>
+            <ol style="margin-right: 20px; line-height: 2;">
+                <li>صورة شخصية لك.</li>
+                <li>جدول يحتوي على مهاراتك.</li>
+                <li>نموذج تواصل (Contact Form).</li>
+            </ol>
+
+            <div style="margin-top: 40px; padding: 20px; background-color: #e8f8f5; border-radius: 8px; border: 1px solid #27ae60;">
+                <h3><i class="fas fa-check-circle"></i> تمرين سريع</h3>
+                <p>قم بفتح محرر الأكواد (VS Code)، أنشئ ملفاً باسم index.html، واكتب اسمك بحجم h1 ووصفاً بسيطاً عن نفسك بحجم p.</p>
+            </div>
+        </main>
+    </section>
+
+    <section class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title">أسئلة شائعة عن HTML</h2>
+            <div class="accordion-item">
+                <div class="accordion-header">هل أحتاج لتعلم لغة برمجة قبل HTML؟</div>
+                <div class="accordion-body">لا، HTML هي لغة هيكلة وليست برمجة، وهي أسهل نقطة انطلاق.</div>
+            </div>
+            <div class="accordion-item">
+                <div class="accordion-header">ما هو البرنامج الذي أحتاجه؟</div>
+                <div class="accordion-body">ننصح باستخدام Visual Studio Code، وهو مجاني ومتاح للجميع.</div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer"><p>جميع الحقوق محفوظة لدى حسام الصلوي &copy; 2026</p></footer>
+</body>
+</html>

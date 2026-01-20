@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل جديد</title>
+ <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="container navbar">
+            <div class="logo">أكاديمية حسام للبرمجة</div>
+            <ul class="nav-links">
+                <li><a class="a" href="index.html">الرئيسية</a></li>
+                <li><a class="a" href="log.html" class="active">تسجيل</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="section-padding container">
+        <h2 class="section-title">انضم إلى مجتمعنا التعليمي</h2>
+        
+        <div style="display: flex; flex-wrap: wrap; gap: 40px; justify-content: center;">
+            
+            <div class="form-box" style="flex: 1; min-width: 320px;">
+                <h3 style="margin-bottom: 20px; color: #2c3e50;">بيانات الطالب</h3>
+                <form action="#">
+                    <div class="form-group">
+                        <label><i class="fas fa-user"></i> الاسم الكامل:</label>
+                        <input type="text" required placeholder="مثال: حسام منير الصلوي">
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-envelope"></i> البريد الإلكتروني:</label>
+                        <input type="email" required placeholder="hosam@mail.com">
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-lock"></i> كلمة المرور:</label>
+                        <input type="password" required minlength="8" placeholder="********">
+                    </div>
+                    <div class="form-group">
+                        <label><i class="fas fa-university"></i> القسم:</label>
+                        <select>
+                            <option>علوم حاسوب</option>
+                             <option>نظم معلومات</option>
+                             <option>تقنية معلومات</option>
+                             <option>أمن سيبراني</option>
+                        </select>
+                    </div>
+                    
+                    <div style="margin: 20px 0;">
+                        <input type="checkbox" id="terms" required style="width: auto;">
+                        <label for="terms" style="display: inline;">أوافق على الشروط والأحكام</label>
+                    </div>
+
+                    <button type="submit" class="btn" style="width: 100%;">إنشاء حساب جديد</button>
+                </form>
+            </div>
+
+            <div style="flex: 1; min-width: 300px; padding-top: 20px;">
+                <h3>لماذا يجب عليك التسجيل؟</h3>
+                <ul style="margin-top: 20px; font-size: 1.1rem;">
+                    <li style="margin-bottom: 15px;"><i class="fas fa-check-circle" style="color: #27ae60;"></i> وصول غير محدود للمحتوى.</li>
+                    <li style="margin-bottom: 15px;"><i class="fas fa-check-circle" style="color: #27ae60;"></i> تحميل الأكواد المصدرية.</li>
+                    <li style="margin-bottom: 15px;"><i class="fas fa-check-circle" style="color: #27ae60;"></i> شهادة إتمام معتمدة.</li>
+                    <li style="margin-bottom: 15px;"><i class="fas fa-check-circle" style="color: #27ae60;"></i> دعم فني مباشر من المدربين.</li>
+                </ul>
+                <div style="margin-top: 30px; background: #e8f8f5; padding: 20px; border-radius: 8px;">
+                    <p><strong>ملاحظة:</strong> يرجى التأكد من كتابة الاسم كما هو في البطاقة الجامعية لإصدار الشهادة.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-light">
+        <div class="container">
+            <h2 class="section-title">خطط الاشتراك</h2>
+            <div class="grid-3">
+                <div class="pricing-card">
+                    <h3>الطالب الزائر</h3>
+                    <div class="price">مجاني</div>
+                    <p>مشاهدة الدروس فقط</p>
+                    <button class="btn btn-outline">اختر الخطة</button>
+                </div>
+                <div class="pricing-card featured">
+                    <h3>الطالب المجتهد</h3>
+                    <div class="price">$10</div>
+                    <p>دروس + شهادات + أكواد</p>
+                    <button class="btn">الأكثر طلباً</button>
+                </div>
+                <div class="pricing-card">
+                    <h3>الاشتراك الذهبي</h3>
+                    <div class="price">$25</div>
+                    <p>كل المميزات + دروس خاصة</p>
+                    <button class="btn btn-outline">اختر الخطة</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer"><p>جميع الحقوق محفوظة حسام الصلوي &copy; 2026</p></footer>
+</body>
+</html>
